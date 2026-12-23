@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- Source of docs/cover.png. Render it at 1280x640 with Chrome:
+     chrome --headless --allow-file-access-from-files --force-device-scale-factor=2 \
+       --window-size=1280,640 --screenshot=docs/cover.png tool/cover.html -->
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Grenze; src: url(../assets/fonts/GrenzeGotisch.ttf); font-weight: 100 900; }
+  @font-face { font-family: Alegreya; src: url(../assets/fonts/AlegreyaSans-Medium.ttf); }
+  * { margin: 0; box-sizing: border-box; }
+  body { width: 1280px; height: 640px; overflow: hidden; position: relative; background: #6E3B4E; color: #F6EEDF; }
+  svg { position: absolute; inset: 0; }
+  h1 { position: absolute; left: 72px; top: 70px; font: 700 158px/1 Grenze; }
+  p { position: absolute; left: 78px; top: 246px; width: 480px; font: 34px/1.25 Alegreya; }
+  .phone { position: absolute; width: 292px; border: 7px solid #120E1B; border-radius: 46px; overflow: hidden; box-shadow: 0 24px 60px #0009; }
+  .phone img { display: block; width: 100%; }
+</style>
+<svg viewBox="0 0 1280 640">
+  <circle cx="622" cy="376" r="66" fill="#F2BE5C"/>
+  <path d="M0 470 150 392l150 66 170-76 240 66 170-74 200 86 200-96v400H0Z" fill="#4A2A45"/>
+  <g transform="translate(286 273) scale(1.15)" fill="#241B33">
+    <path d="M176 230V140h20V92h10V82h8v10h8V82h8v10h10v18h22V66h9V54h8v12h9V54h8v12h9v44h20V98h9v10h9V98h9v42h20v90Z"/>
+    <path d="M276 84h10v14h-10ZM212 106h8v12h-8Z" fill="#F2BE5C"/>
+  </g>
+  <path d="M0 506c200-52 400-38 640-16s440 10 640-30v180H0Z" fill="#1C1629"/>
+</svg>
+<h1>SoundBox</h1>
+<p>Rain, tavern crowd, dragon roar. Your game’s sounds, one tap away.</p>
+<div class="phone" style="left:936px;top:92px;transform:rotate(5deg)"><img src="../docs/screenshots/01-collections.png"></div>
+<div class="phone" style="left:760px;top:44px;transform:rotate(-4deg)"><img src="../docs/screenshots/05-pads-playing.png"></div>
