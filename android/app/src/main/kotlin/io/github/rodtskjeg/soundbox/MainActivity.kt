@@ -1,4 +1,4 @@
-package com.example.my_first_app
+package io.github.rodtskjeg.soundbox
 
 import io.flutter.embedding.android.FlutterActivity
 
